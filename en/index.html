@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spell a Home | A cozy word game about mending an old cottage</title>
+<meta name="description" content="Spell an English word and something broken is mended. Follow Xiaohe and her mother from a leaking cottage to the lighthouse: ten chapters, forty things to repair. Play the first one on this page.">
+<link rel="canonical" href="https://stevechou168.github.io/spell-a-home/en/">
+<link rel="alternate" hreflang="zh-Hant" href="https://stevechou168.github.io/spell-a-home/">
+<link rel="alternate" hreflang="en" href="https://stevechou168.github.io/spell-a-home/en/">
+<link rel="alternate" hreflang="x-default" href="https://stevechou168.github.io/spell-a-home/en/">
+<meta name="theme-color" content="#0f3444">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Spell a Home | A cozy word game about mending an old cottage">
+<meta property="og:description" content="Spell an English word and something broken is mended. Follow Xiaohe and her mother from a leaking cottage to the lighthouse: ten chapters, forty things to repair. Play the first one on this page.">
+<meta property="og:url" content="https://stevechou168.github.io/spell-a-home/en/">
+<meta property="og:image" content="https://stevechou168.github.io/spell-a-home/assets/og_en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" sizes="32x32" href="../assets/icon-32.png">
+<link rel="icon" sizes="192x192" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="stylesheet" href="../site.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"MobileApplication","name":"Spell a Home","operatingSystem":"Android 7.0+","applicationCategory":"GameApplication","description":"Spell an English word and something broken is mended. Follow Xiaohe and her mother from a leaking cottage to the lighthouse: ten chapters, forty things to repair. Play the first one on this page.","url":"https://stevechou168.github.io/spell-a-home/en/","image":"https://stevechou168.github.io/spell-a-home/assets/icon-192.png","installUrl":"https://play.google.com/store/apps/details?id=com.ziling.ziling","inLanguage":["zh-Hant","en","ja","ko","vi","hi"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Perpetual Motion Creative Studio","url":"https://stevechou168.github.io/"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does it cost anything?","acceptedAnswer":{"@type":"Answer","text":"It is free to download, nothing in the app costs money, and you do not need an account."}},{"@type":"Question","name":"Are there ads?","acceptedAnswer":{"@type":"Answer","text":"Yes. There is a banner at the bottom of the home screen, and after finishing a chapter you watch one ad to open the next. There are no ads on the spelling screen."}},{"@type":"Question","name":"How much English do I need?","acceptedAnswer":{"@type":"Answer","text":"It starts with three-letter words such as ICE, TEA and WIN. It suits people who are starting English, and anyone who enjoys a gentle word puzzle."}},{"@type":"Question","name":"What if I get stuck?","acceptedAnswer":{"@type":"Answer","text":"You can hear the word or ask for a hint. Each chapter ends with a word list, and the ones you missed are set aside to practise again."}},{"@type":"Question","name":"Does it work offline?","acceptedAnswer":{"@type":"Answer","text":"Yes. The story, the spelling and the small games are all on your phone."}},{"@type":"Question","name":"Where is my progress kept?","acceptedAnswer":{"@type":"Answer","text":"On your phone. It is removed if you uninstall the app."}},{"@type":"Question","name":"Which languages and phones?","acceptedAnswer":{"@type":"Answer","text":"English, Traditional Chinese, Japanese, Korean, Vietnamese and Hindi. It needs Android 7.0 or later and runs on tablets too."}}]}]</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="#main"><img src="../assets/icon.webp" alt="" width="40" height="40"><span>Spell a Home</span></a>
+  <nav><a href="#story">Story</a><a href="#film">Trailer</a><a href="#rooms">Ten rooms</a><a href="#cat">The cat</a><a href="#faq">FAQ</a></nav>
+  <details class="menu"><summary>Menu</summary><div><a href="#story">Story</a><a href="#film">Trailer</a><a href="#rooms">Ten rooms</a><a href="#cat">The cat</a><a href="#faq">FAQ</a><a class="menu__lang" href="../" lang="zh-Hant">中文</a></div></details>
+  <button class="sound" id="sound" type="button" aria-pressed="false">♪ Play music</button>
+  <a class="get get--bar" href="https://play.google.com/store/apps/details?id=com.ziling.ziling&amp;hl=en">Get it free</a>
+  <a class="lang" href="../" lang="zh-Hant" hreflang="zh-Hant">中文</a>
+</header>
+<main id="main">
+<section class="hero" id="hero">
+  <div class="house" id="house">
+    <div class="scene">
+      <img src="../assets/home/old.webp" alt="The cottage" width="1254" height="1254" fetchpriority="high">
+      <img class="lit" src="../assets/home/lit.webp" alt="" loading="lazy">
+      <img class="piece" data-word="garden" src="../assets/home/garden0.webp" loading="lazy" alt="" style="left:0%;top:56.938%;width:39.314%"><img class="piece" data-word="lantern" src="../assets/home/lantern0.webp" loading="lazy" alt="" style="left:5.024%;top:27.671%;width:33.573%"><img class="piece" data-word="chimney" src="../assets/home/chimney0.webp" loading="lazy" alt="" style="left:62.041%;top:0%;width:34.45%"><img class="piece" data-word="window" src="../assets/home/window0.webp" loading="lazy" alt="" style="left:56.14%;top:37.64%;width:43.78%"><img class="piece" data-word="candle" src="../assets/home/candle0.webp" loading="lazy" alt="" style="left:66.746%;top:64.035%;width:30.383%">
+      <img class="who who--wait" src="../assets/home/wait.webp" alt=""><img class="who who--hug" src="../assets/home/hug.webp" alt="" loading="lazy">
+      <canvas id="rain" aria-hidden="true"></canvas>
+      <button class="pin" type="button" data-word="garden" style="left:15%;top:74%" aria-label="Mend this: garden"></button><button class="pin" type="button" data-word="lantern" style="left:24%;top:47%" aria-label="Mend this: lantern"></button><button class="pin" type="button" data-word="chimney" style="left:75%;top:18%" aria-label="Mend this: chimney"></button><button class="pin" type="button" data-word="window" style="left:78%;top:54%" aria-label="Mend this: window"></button><button class="pin" type="button" data-word="candle" style="left:82%;top:80%" aria-label="Mend this: candle"></button>
+    </div>
+    <p class="told" id="told" aria-live="polite">Floodwaters broke the bridge home. What will you mend first tonight?</p>
+  </div>
+  <div class="desk">
+    <h1><span>Spell a word.</span> <span>Light a home.</span></h1>
+    <p class="lede">Swipe or tap the letters to spell the word, and the broken thing is mended.</p>
+    <div class="play" id="play">
+      <div class="ask"><p id="clue"></p><button class="soft" id="hear" type="button">Hear it</button><button class="soft" id="hint" type="button">Hint</button></div>
+      <div class="blanks" id="blanks" aria-live="polite"></div>
+      <div class="wheel" id="wheel" role="group" aria-label="Letters"><svg viewBox="0 0 100 100" aria-hidden="true"><polyline id="line" points=""/></svg></div>
+      <div class="fixed" id="fixed" hidden><p>Change the design</p><div class="styles" id="styles"></div><button class="next" id="next" type="button"></button></div>
+      <div class="finish" id="finish" hidden><h2>The cottage is lit</h2><p>Nine more chapters and thirty-five more things are waiting to be mended.</p><a class="get " href="https://play.google.com/store/apps/details?id=com.ziling.ziling&amp;hl=en">Get it free on Google Play</a><button class="soft" id="again" type="button">Mend it again</button></div>
+    </div>
+    <div class="take" id="take"><a class="get " href="https://play.google.com/store/apps/details?id=com.ziling.ziling&amp;hl=en">Get it free on Google Play</a><small>Android 7.0 or later, no account needed</small><figure class="qr"><img src="../assets/qr.svg" alt="QR code for the Google Play page" width="132" height="132"><figcaption>Scan to download</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <h2>Grandma is still out in the fog</h2>
+  <ol tabindex="0"><li><img src="../assets/story/1.webp" alt="" width="627" height="627" loading="lazy"><h3>Morning of the Red Sail</h3><p>Grandma tucked a floppy-eared plush bunny into Xiaohe's arms.<br>&quot;Bring him to greet me when I sail home.&quot;</p></li><li><img src="../assets/story/2.webp" alt="" width="627" height="627" loading="lazy"><h3>Promise by the Window</h3><p>&quot;How will you find us in the dark?&quot;<br>Grandma pointed to the hillside cottage: &quot;Leave a lamp lit for me, and I'll know the way home.&quot;</p></li><li><img src="../assets/story/3.webp" alt="" width="627" height="627" loading="lazy"><h3>The Lighthouse Went Dark</h3><p>At dusk, thick sea fog rolled in. The lighthouse flickered twice and went dark. Looking at the waves, Xiaohe could no longer spot the red sail.</p></li><li><img src="../assets/story/4.webp" alt="" width="627" height="627" loading="lazy"><h3>Let's Light the Lamp</h3><p>Floodwaters washed out the bridge. Mom held Xiaohe's hand as they climbed to the old hillside cottage.<br>&quot;Mom, Grandma is still waiting for our light.&quot;</p></li></ol>
+</section>
+
+<section class="film" id="film">
+  <h2>Watch a house light up in thirty seconds</h2>
+  <video controls playsinline preload="none" poster="../assets/film/en.webp" aria-label="Play the trailer" src="../assets/film/en.mp4" width="1280" height="720"></video>
+</section>
+
+<section class="rooms" id="rooms">
+  <h2>Ten chapters, forty broken things</h2>
+  <div class="tabs" role="tablist"><button type="button" role="tab" id="tab-living" aria-controls="room-living" aria-selected="true">Living room</button><button type="button" role="tab" id="tab-storage" aria-controls="room-storage" aria-selected="false" tabindex="-1">Storage room</button><button type="button" role="tab" id="tab-dressing" aria-controls="room-dressing" aria-selected="false" tabindex="-1">Dressing room</button><button type="button" role="tab" id="tab-bedroom" aria-controls="room-bedroom" aria-selected="false" tabindex="-1">Bedroom</button><button type="button" role="tab" id="tab-sewing" aria-controls="room-sewing" aria-selected="false" tabindex="-1">Sewing room</button><button type="button" role="tab" id="tab-bakery" aria-controls="room-bakery" aria-selected="false" tabindex="-1">Bakery</button><button type="button" role="tab" id="tab-glasshouse" aria-controls="room-glasshouse" aria-selected="false" tabindex="-1">Glasshouse</button><button type="button" role="tab" id="tab-study" aria-controls="room-study" aria-selected="false" tabindex="-1">Seaside study</button><button type="button" role="tab" id="tab-harbor" aria-controls="room-harbor" aria-selected="false" tabindex="-1">The lighthouse</button></div>
+  <div class="room" role="tabpanel" id="room-living" aria-labelledby="tab-living">
+    <div class="scene"><img src="../assets/room/living.webp" alt="Living room" width="627" height="627" loading="lazy"><img class="piece" data-word="curtain" data-src="../assets/room/curtain.webp" alt="" style="left:0%;top:0%;width:33.333%"><img class="piece" data-word="picture" data-src="../assets/room/picture.webp" alt="" style="left:34.45%;top:0%;width:56.14%"><img class="piece" data-word="table" data-src="../assets/room/table.webp" alt="" style="left:0%;top:50.08%;width:98.405%"><img class="piece" data-word="kitchen" data-src="../assets/room/kitchen.webp" alt="" style="left:69.856%;top:9.569%;width:30.144%"></div>
+    <div class="room__side"><h3><span>Chapter 2</span> Living room</h3><p>Xiaohe's tummy rumbled. Mom found half a sack of rice in the kitchen, while Xiaohe stood on tiptoe to peer at the painting on the wall.</p>
+    <p class="how">Tap a word to mend it.</p><div class="words"><button type="button" data-word="curtain" aria-pressed="false"><b>curtain</b></button><button type="button" data-word="picture" aria-pressed="false"><b>picture</b></button><button type="button" data-word="table" aria-pressed="false"><b>table</b></button><button type="button" data-word="kitchen" aria-pressed="false"><b>kitchen</b></button></div><button class="soft all" type="button">Mend them all</button></div>
+  </div>
+  <div class="room" role="tabpanel" id="room-storage" aria-labelledby="tab-storage" hidden>
+    <div class="scene"><img src="../assets/room/storage.webp" alt="Storage room" width="627" height="627" loading="lazy"><img class="piece" data-word="ladder" data-src="../assets/room/ladder.webp" alt="" style="left:0%;top:0%;width:36.523%"><img class="piece" data-word="basket" data-src="../assets/room/basket.webp" alt="" style="left:18.022%;top:36.523%;width:47.847%"><img class="piece" data-word="blanket" data-src="../assets/room/blanket.webp" alt="" style="left:48.325%;top:40.67%;width:51.675%"><img class="piece" data-word="teapot" data-src="../assets/room/teapot.webp" alt="" style="left:64.274%;top:24.083%;width:35.726%"></div>
+    <div class="room__side"><h3><span>Chapter 3</span> Storage room</h3><p>A draft slipped under the door. Xiaohe sneezed, so Mom picked up the teapot and pushed open the little storage door.</p>
+    <p class="how">Tap a word to mend it.</p><div class="words"><button type="button" data-word="ladder" aria-pressed="false"><b>ladder</b></button><button type="button" data-word="basket" aria-pressed="false"><b>basket</b></button><button type="button" data-word="blanket" aria-pressed="false"><b>blanket</b></button><button type="button" data-word="teapot" aria-pressed="false"><b>teapot</b></button></div><button class="soft all" type="button">Mend them all</button></div>
+  </div>
+  <div class="room" role="tabpanel" id="room-dressing" aria-labelledby="tab-dressing" hidden>
+    <div class="scene"><img src="../assets/room/dressing.webp" alt="Dressing room" width="627" height="627" loading="lazy"><img class="piece" data-word="closet" data-src="../assets/room/closet.webp" alt="" style="left:0%;top:0%;width:43.541%"><img class="piece" data-word="drawer" data-src="../assets/room/drawer.webp" alt="" style="left:27.592%;top:27.113%;width:54.705%"><img class="piece" data-word="cabinet" data-src="../assets/room/cabinet.webp" alt="" style="left:67.464%;top:0%;width:32.536%"></div>
+    <div class="room__side"><h3><span>Chapter 4</span> Dressing room</h3><p>&quot;That was the very first bunny Grandma taught me to embroider,&quot; Mom smiled. This cottage was her own childhood home.</p>
+    <p class="how">Tap a word to mend it.</p><div class="words"><button type="button" data-word="closet" aria-pressed="false"><b>closet</b></button><button type="button" data-word="drawer" aria-pressed="false"><b>drawer</b></button><button type="button" data-word="cabinet" aria-pressed="false"><b>cabinet</b></button></div><button class="soft all" type="button">Mend them all</button></div>
+  </div>
+  <div class="room" role="tabpanel" id="room-bedroom" aria-labelledby="tab-bedroom" hidden>
+    <div class="scene"><img src="../assets/room/bedroom.webp" alt="Bedroom" width="627" height="627" loading="lazy"><img class="piece" data-word="pillow" data-src="../assets/room/pillow.webp" alt="" style="left:0%;top:36.364%;width:48.644%"><img class="piece" data-word="timer" data-src="../assets/room/timer.webp" alt="" style="left:35.885%;top:0%;width:44.179%"><img class="piece" data-word="glass" data-src="../assets/room/glass.webp" alt="" style="left:66.507%;top:6.061%;width:33.493%"><img class="piece" data-word="bear" data-src="../assets/room/bear.webp" alt="" style="left:29.187%;top:51.196%;width:53.589%"></div>
+    <div class="room__side"><h3><span>Chapter 5</span> Bedroom</h3><p>Thunder rolled again. Hearing a soft ticking beside the bed, Xiaohe peeked out with her bunny. Who will keep her company tonight?</p>
+    <p class="how">Tap a word to mend it.</p><div class="words"><button type="button" data-word="pillow" aria-pressed="false"><b>pillow</b></button><button type="button" data-word="timer" aria-pressed="false"><b>timer</b></button><button type="button" data-word="glass" aria-pressed="false"><b>glass</b></button><button type="button" data-word="bear" aria-pressed="false"><b>bear</b></button></div><button class="soft all" type="button">Mend them all</button></div>
+  </div>
+  <div class="room" role="tabpanel" id="room-sewing" aria-labelledby="tab-sewing" hidden>
+    <div class="scene"><img src="../assets/room/sewing.webp" alt="Sewing room" width="627" height="627" loading="lazy"><img class="piece" data-word="jacket" data-src="../assets/room/jacket.webp" alt="" style="left:0%;top:3.828%;width:49.601%"><img class="piece" data-word="scissors" data-src="../assets/room/scissors.webp" alt="" style="left:0%;top:62.52%;width:77.193%"><img class="piece" data-word="thread" data-src="../assets/room/thread.webp" alt="" style="left:53.748%;top:37.959%;width:40.51%"><img class="piece" data-word="boots" data-src="../assets/room/boots.webp" alt="" style="left:68.262%;top:45.136%;width:31.738%"></div>
+    <div class="room__side"><h3><span>Chapter 6</span> Sewing room</h3><p>The rain stopped at dawn. White fog hid even the lighthouse afar, so Mom remembered the old sewing machine.</p>
+    <p class="how">Tap a word to mend it.</p><div class="words"><button type="button" data-word="jacket" aria-pressed="false"><b>jacket</b></button><button type="button" data-word="scissors" aria-pressed="false"><b>scissors</b></button><button type="button" data-word="thread" aria-pressed="false"><b>thread</b></button><button type="button" data-word="boots" aria-pressed="false"><b>boots</b></button></div><button class="soft all" type="button">Mend them all</button></div>
+  </div>
+  <div class="room" role="tabpanel" id="room-bakery" aria-labelledby="tab-bakery" hidden>
+    <div class="scene"><img src="../assets/room/bakery.webp" alt="Bakery" width="627" height="627" loading="lazy"><img class="piece" data-word="stove" data-src="../assets/room/stove.webp" alt="" style="left:0%;top:4.306%;width:52.472%"><img class="piece" data-word="bread" data-src="../assets/room/bread.webp" alt="" style="left:6.858%;top:43.222%;width:64.274%"><img class="piece" data-word="flour" data-src="../assets/room/flour.webp" alt="" style="left:57.735%;top:30.463%;width:42.265%"><img class="piece" data-word="butter" data-src="../assets/room/butter.webp" alt="" style="left:51.994%;top:66.507%;width:48.006%"></div>
+    <div class="room__side"><h3><span>Chapter 7</span> Bakery</h3><p>Xiaohe was ready to hang the flag at the harbor. Mom said the road to the sea is long—let's fill the empty lunch bag first.</p>
+    <p class="how">Tap a word to mend it.</p><div class="words"><button type="button" data-word="stove" aria-pressed="false"><b>stove</b></button><button type="button" data-word="bread" aria-pressed="false"><b>bread</b></button><button type="button" data-word="flour" aria-pressed="false"><b>flour</b></button><button type="button" data-word="butter" aria-pressed="false"><b>butter</b></button></div><button class="soft all" type="button">Mend them all</button></div>
+  </div>
+  <div class="room" role="tabpanel" id="room-glasshouse" aria-labelledby="tab-glasshouse" hidden>
+    <div class="scene"><img src="../assets/room/glasshouse.webp" alt="Glasshouse" width="627" height="627" loading="lazy"><img class="piece" data-word="tomato" data-src="../assets/room/tomato.webp" alt="" style="left:0%;top:0%;width:42.584%"><img class="piece" data-word="pumpkin" data-src="../assets/room/pumpkin.webp" alt="" style="left:0%;top:41.467%;width:49.761%"><img class="piece" data-word="flower" data-src="../assets/room/flower.webp" alt="" style="left:52.313%;top:0%;width:47.687%"><img class="piece" data-word="water" data-src="../assets/room/water.webp" alt="" style="left:48.325%;top:45.455%;width:51.675%"></div>
+    <div class="room__side"><h3><span>Chapter 8</span> Glasshouse</h3><p>Mud covered the path to the harbor. Inside the glasshouse, tiny footprints wound past fallen pots and stopped at the back door.</p>
+    <p class="how">Tap a word to mend it.</p><div class="words"><button type="button" data-word="tomato" aria-pressed="false"><b>tomato</b></button><button type="button" data-word="pumpkin" aria-pressed="false"><b>pumpkin</b></button><button type="button" data-word="flower" aria-pressed="false"><b>flower</b></button><button type="button" data-word="water" aria-pressed="false"><b>water</b></button></div><button class="soft all" type="button">Mend them all</button></div>
+  </div>
+  <div class="room" role="tabpanel" id="room-study" aria-labelledby="tab-study" hidden>
+    <div class="scene"><img src="../assets/room/study.webp" alt="Seaside study" width="627" height="627" loading="lazy"><img class="piece" data-word="books" data-src="../assets/room/books.webp" alt="" style="left:0%;top:2.871%;width:40.67%"><img class="piece" data-word="parrot" data-src="../assets/room/parrot.webp" alt="" style="left:60.925%;top:0%;width:39.075%"><img class="piece" data-word="envelope" data-src="../assets/room/envelope.webp" alt="" style="left:22.01%;top:54.705%;width:58.054%"><img class="piece" data-word="pencil" data-src="../assets/room/pencil.webp" alt="" style="left:55.183%;top:66.348%;width:44.817%"></div>
+    <div class="room__side"><h3><span>Chapter 9</span> Seaside study</h3><p>The parrot landed on the seaside study's windowsill. Wind flipped open a thick book, revealing an envelope sealed in red wax.</p>
+    <p class="how">Tap a word to mend it.</p><div class="words"><button type="button" data-word="books" aria-pressed="false"><b>books</b></button><button type="button" data-word="parrot" aria-pressed="false"><b>parrot</b></button><button type="button" data-word="envelope" aria-pressed="false"><b>envelope</b></button><button type="button" data-word="pencil" aria-pressed="false"><b>pencil</b></button></div><button class="soft all" type="button">Mend them all</button></div>
+  </div>
+  <div class="room" role="tabpanel" id="room-harbor" aria-labelledby="tab-harbor" hidden>
+    <div class="scene"><img src="../assets/room/harbor.webp" alt="The lighthouse" width="627" height="627" loading="lazy"></div>
+    <div class="room__side"><h3><span>Chapter 10</span> The lighthouse</h3><p>Only waves answered at the harbor. Xiaohe waved her red flag with all her might. Dusk is falling—relight the lighthouse now!</p>
+    <p class="lock">Collect all 45 stars in the first nine chapters to get here.</p></div>
+  </div>
+</section>
+
+<section class="more">
+  <div><h2>Rain leaks in. Porridge burns.</h2><p>Every chapter has one small job to do.</p><ul><li>Catch the drips from the roof</li><li>Mind the fire under the porridge</li><li>Turn over cards to match words</li><li>Sew a red flag</li><li>Remember the lighthouse signal</li></ul></div>
+  <figure><img src="../assets/shot/en_spell.webp" alt="" width="620" height="1025" loading="lazy"><figcaption>Short words first, then the big one</figcaption></figure><figure><img src="../assets/shot/en_event.webp" alt="" width="620" height="1025" loading="lazy"><figcaption>Match the pairs</figcaption></figure>
+</section>
+
+<section class="cat" id="cat">
+  <div class="cat__stage"><img id="catpose" src="../assets/cat/peek.webp" alt="" width="306" height="256" loading="lazy"><p id="catsay" aria-live="polite">It is watching you from behind a flowerpot.</p></div>
+  <div><h2>There is a cat under the eaves</h2><p>It has a ginger patch on its left ear, and no name yet.</p>
+    <label>Give it a name<input id="catname" type="text" maxlength="10" autocomplete="off"></label>
+    <div class="acts"><button type="button" class="soft" data-act="eat">Put down a dish</button><button type="button" class="soft" data-act="come">Stroke it</button><button type="button" class="soft" data-act="stretch">Play</button><button type="button" class="soft" data-act="sleep">Let it sleep</button></div>
+    <div class="beds"><img src="../assets/cat/bed0.webp" alt="" loading="lazy"><img src="../assets/cat/bed1.webp" alt="" loading="lazy"><img src="../assets/cat/bed2.webp" alt="" loading="lazy"><p>Find the words hidden in the letters to give it a new bed.</p></div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <h2>Questions</h2>
+  <div><details open><summary>Does it cost anything?</summary><p>It is free to download, nothing in the app costs money, and you do not need an account.</p></details><details><summary>Are there ads?</summary><p>Yes. There is a banner at the bottom of the home screen, and after finishing a chapter you watch one ad to open the next. There are no ads on the spelling screen.</p></details><details><summary>How much English do I need?</summary><p>It starts with three-letter words such as ICE, TEA and WIN. It suits people who are starting English, and anyone who enjoys a gentle word puzzle.</p></details><details><summary>What if I get stuck?</summary><p>You can hear the word or ask for a hint. Each chapter ends with a word list, and the ones you missed are set aside to practise again.</p></details><details><summary>Does it work offline?</summary><p>Yes. The story, the spelling and the small games are all on your phone.</p></details><details><summary>Where is my progress kept?</summary><p>On your phone. It is removed if you uninstall the app.</p></details><details><summary>Which languages and phones?</summary><p>English, Traditional Chinese, Japanese, Korean, Vietnamese and Hindi. It needs Android 7.0 or later and runs on tablets too.</p></details></div>
+</section>
+
+<section class="end" id="end">
+  <div><h2>Leave a light on for Grandma</h2><p>The first word is in the garden.</p><a class="get " href="https://play.google.com/store/apps/details?id=com.ziling.ziling&amp;hl=en">Get it free on Google Play</a><figure class="qr"><img src="../assets/qr.svg" alt="QR code for the Google Play page" width="132" height="132"><figcaption>Scan to download</figcaption></figure></div>
+</section>
+</main>
+<footer>
+  <div><b>Other games from the studio</b><a href="https://stevechou168.github.io/math-arcade/en/">Math Arcade</a><a href="https://stevechou168.github.io/number-merge-battle/en/">Number Merge Battle</a><a href="https://stevechou168.github.io/cyber-spinner/en/">Cyber Spinner</a></div>
+  <div><a href="https://stevechou168.github.io/">Perpetual Motion Creative Studio</a><a href="https://stevechou168.github.io/Studio/privacy-policy.html">Privacy policy</a><a href="../" lang="zh-Hant">中文</a></div>
+  <small>Google Play is a trademark of Google LLC.</small>
+</footer>
+<div class="dock"><a class="get get--dock" href="https://play.google.com/store/apps/details?id=com.ziling.ziling&amp;hl=en">Get it free</a></div>
+<script id="data" type="application/json">{"t":{"start":"Floodwaters broke the bridge home. What will you mend first tonight?","pick":"Mend this: {t}","hear":"Hear it","hint":"Hint","wheel":"Letters","wrong":"Not that word. Try again.","style":"Change the design","styles":["Oak","Blossom","Starlight"],"next":"Mend the next one","last":"See the cottage","left":"{n} left","doneH":"The cottage is lit","doneP":"Nine more chapters and thirty-five more things are waiting to be mended.","again":"Mend it again"},"assets":"../assets/","sound":["♪ Play music","♪ Stop music"],"cat":{"h":"There is a cat under the eaves","p":"It has a ginger patch on its left ear, and no name yet.","name":"Give it a name","none":"The cat","acts":[["eat","Put down a dish","{n} has a sniff first, then eats."],["come","Stroke it","{n} leans in and purrs."],["stretch","Play","{n} has a good long stretch."],["sleep","Let it sleep","{n} turns around twice and falls asleep."]],"start":"It is watching you from behind a flowerpot.","beds":"Find the words hidden in the letters to give it a new bed."},"end":"A warm golden glow filled the window. Mom turned her red umbrella upside down to catch the last raindrops.\n\"Tonight, we'll leave this light burning for Grandma.\"","rooms":{"h":"Ten chapters, forty broken things","p":"Tap a word to mend it.","all":"Mend them all","reset":"Undo","chapter":"Chapter {n}","lock":"Collect all 45 stars in the first nine chapters to get here."},"zh":false,"things":[{"word":"garden","name":"garden","clue":"A yard where flowers grow","told":"Xiaohe parted the wet branches and found the path to the door for Mom."},{"word":"lantern","name":"lantern","clue":"A hanging lamp with handle","told":"\"Look, here's the doorknob!\" Xiaohe lifted the lantern high."},{"word":"chimney","name":"chimney","clue":"Roof pipe for fireplace smoke","told":"The chimney drew warmly. Mom set the bunny by the hearth to dry its long ears."},{"word":"window","name":"window","clue":"Glass frame to see outside","told":"The window latched shut. The wind softened, and Xiaohe relaxed her clenched hand."},{"word":"candle","name":"candle","clue":"Wax stick with a warm flame","told":"Xiaohe placed the candle on the sill and waved her bunny seaward: \"Grandma, there's light here!\""}]}</script>
+<script src="../site.js" defer></script>
+</body>
+</html>
