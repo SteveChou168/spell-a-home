@@ -165,7 +165,7 @@
       return b;
     }));
     const left = D.things.length - mended.size;
-    $('#next').textContent = left ? T.next + (D.zh ? '（' + fill(T.left, { n: left }) + '）' : ' (' + fill(T.left, { n: left }) + ')') : T.last;
+    $('#next').textContent = left ? T.next + (D.wide ? '（' + fill(T.left, { n: left }) + '）' : ' (' + fill(T.left, { n: left }) + ')') : T.last;
     show('fixed');
   }
   $('#next').addEventListener('click', () => {
@@ -245,6 +245,10 @@
     $('.dock').classList.toggle('on', !inView.play && !inView.take && !inView.end);
   });
   ['hero', 'play', 'take', 'rooms', 'end'].forEach((id) => seen.observe(document.getElementById(id)));
-  $$('.menu a').forEach((x) => x.addEventListener('click', () => { $('.menu').open = false; }));
+  $$('.menu, .langs').forEach((box) => {
+    $$('a', box).forEach((x) => x.addEventListener('click', () => { box.open = false; }));
+    document.addEventListener('click', (e) => { if (!box.contains(e.target)) box.open = false; });
+    box.addEventListener('keydown', (e) => { if (e.key === 'Escape' && box.open) { box.open = false; $('summary', box).focus(); } });
+  });
   $('.film video')?.addEventListener('play', () => { if (on) setSound(false); });
 })();
