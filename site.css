@@ -115,7 +115,7 @@ footer { padding: 2.5rem var(--gut) 3rem; background: var(--deep); color: #d5e4e
   .wheel { --d: clamp(12rem, min(62vw, 30svh), 21rem); }
 }
 @media (max-width: 44rem) {
-  body { font-size: 1rem; } .bar { height: 3.5rem; gap: .75rem; padding: 0 1rem; } .brand span, .bar > .langs { display: none; } .menu .menu__lang { display: grid; } .menu div { right: auto; left: -5rem; } .sound, .bar .get--bar { padding: .3rem .8rem; font-size: .97rem; }
+  body { font-size: 1rem; } .bar { height: 3.5rem; gap: .75rem; padding: 0 1rem; } .brand span, .bar > .langs { display: none; } .menu .menu__lang { display: grid; } .menu div { position: fixed; left: 1rem; right: 1rem; top: 3.7rem; } .sound, .bar .get--bar { padding: .3rem .8rem; font-size: .97rem; }
   /* The picture keeps the full width and gives up a strip of sky and grass, so that the whole wheel fits below it. */
   .hero { --side: 100vw; --h: clamp(80vw, 41svh, 100vw); }
   h1 { font-size: clamp(1.3rem, 6.6vw, 2.3rem); } :lang(en) h1 { font-size: clamp(1.2rem, 6.1vw, 2.2rem); } :lang(vi) h1, :lang(hi) h1 { font-size: clamp(1.15rem, 5.6vw, 2.1rem); }
